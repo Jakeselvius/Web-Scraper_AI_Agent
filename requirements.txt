@@ -3,5 +3,6 @@ wikipedia
 langchain-community
 langchain-anthropic
 langchain-openai
+langchain_google_genai
 python-dotenv
 pydantic
